@@ -15,7 +15,7 @@ Projeto em andamento, visando a prática com a linguagem JavaScript.
 ## ✒️ Autores
 
 * **Nerval de Jesus Santos Junior** - *Documentação - Dev - Engenheiro* - [Perfil do GitHub](https://github.com/nervaljunior)
-* **Anderson Carvalhal Pimenta** - *Documentação - Dev - Engenheiro* - [Perfil do GitHub](https://github.com/andersoncarvalhal-dev)
+* **Anderson Carvalhal Pimenta** - *Documentação - Dev - Engenheiro* - [Perfil do GitHub](https://github.com/andersoncarvalhal-eng)
 
 
 ## 🚀 Começando
